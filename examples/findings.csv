@@ -1,0 +1,3 @@
+asset,reference,title,base_score,exploited,evidence,remediation,assignee,due
+demo-internal,DEMO-IMPORT-01,Unmaintained package,7.5,false,Synthetic test record,Review package status and apply approved update,Platform,
+demo-edge,DEMO-IMPORT-02,Configuration review,6.5,false,Synthetic test record,Validate baseline and review configuration,Infrastructure,

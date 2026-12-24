@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CyberRisk — Vulnerability Management</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<section id="login" class="login">
+ <div class="login-intro"><div class="logo"><span class="mark">CR</span> CyberRisk</div><h1>Prioritize risk.<br>Protect what matters.</h1><p>Asset inventory, vulnerability management and remediation tracking in one private workspace.</p><span class="local">● LOCAL WORKSPACE</span></div>
+ <form id="loginForm" class="login-form"><h2>Welcome back</h2><p class="muted">Sign in with your workspace credentials.</p><label>Username<input name="username" autocomplete="username" required maxlength="40"></label><label>Password<input type="password" name="password" autocomplete="current-password" required maxlength="128"></label><button class="primary">Sign in</button><p id="loginError" class="error" role="alert"></p></form>
+</section>
+<div id="workspace" hidden>
+ <aside><div class="logo"><span class="mark">CR</span><div>CyberRisk<small>EXPOSURE MANAGEMENT</small></div></div>
+  <nav id="nav" aria-label="Main navigation"><button data-view="overview" class="active"><span>▦</span> Overview</button><button data-view="assets"><span>▤</span> Asset inventory</button><button data-view="findings"><span>◈</span> Risk register</button><button data-view="reports"><span>▥</span> Reports</button><button data-view="import"><span>⇧</span> Import &amp; export</button><button data-view="admin" id="adminNav" hidden><span>⚙</span> Administration</button></nav>
+  <div class="aside-bottom"><div class="local">● Local instance</div><div id="account"></div><button id="logout" class="outline">Sign out</button></div>
+ </aside>
+ <main><header class="topbar"><div><div class="crumb">Workspace / <span id="crumb">Overview</span></div><h1 id="title">Overview</h1><p id="subtitle" class="muted"></p></div><div class="toolbar"><button id="refresh" class="outline">↻ Refresh</button><button id="demo" class="primary">Load sample data</button></div></header><div id="feedback" role="status" hidden></div><section id="content" aria-live="polite"></section><footer>CyberRisk · Local workspace · UTC dates</footer></main>
+</div>
+<dialog id="modal"><div id="modalContent"></div></dialog>
+</body></html>
